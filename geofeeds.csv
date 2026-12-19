@@ -575,6 +575,7 @@
 198.88.192.0/20,ID,ID-JK,Jakarta Barat,
 198.88.208.0/21,US,US-CA,Los Angeles,
 198.88.218.0/23,US,US-CA,Los Angeles,
+198.104.0.0/17,US,US-CA,Los Angeles,
 198.104.192.0/21,MX,MX-CHP,Querétaro,
 198.104.200.0/23,US,US-CA,Los Angeles,
 198.104.204.0/22,US,US-VA,Ashburn,
